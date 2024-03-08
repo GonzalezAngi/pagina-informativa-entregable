@@ -1,0 +1,15 @@
+footer {
+    text-align: center;
+    margin-top: 30px;
+}
+
+footer div {
+    background-color: var(--gray-color-dark);
+    padding: 5px;
+    width: 114%;
+
+}
+
+footer div a{
+    color: white;
+}

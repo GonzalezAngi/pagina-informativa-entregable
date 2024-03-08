@@ -1,0 +1,30 @@
+#main-menu {
+    float: left;
+    width: 115%;
+    background-color: var(--primary-color);
+    text-transform: uppercase;
+}
+
+#main-menu > ul > li {
+    float: left;
+    margin: 10px 0;
+}
+
+#main-menu > ul > li > a {
+    padding: 10px 20px;
+    color: white;
+    border: 2px solid white;
+}
+
+#main-menu > ul > li > a:hover {
+    background-color: var(--primary-color-dark);
+}
+
+#main-menu > ul > li > ul {
+    display: none;
+}
+
+#main-menu > ul > li:hover > ul {
+    display: block;
+    position: absolute;
+}

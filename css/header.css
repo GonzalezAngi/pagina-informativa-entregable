@@ -1,0 +1,18 @@
+header {
+    text-align: center;
+    font-family: "NunitoSans-Bold", Arial, Helvetica, sans-serif;
+}
+
+header img {
+    text-align: center;
+    width: 150px;    
+    margin-left: 130px;
+}
+
+header h1 {
+    color: var(--primary-color);
+    font-size: 50px;
+    margin: 0;
+    text-shadow: 2px 2px 5px var(--gray-color);
+    margin-left: 130px;
+}
